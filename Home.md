@@ -1,0 +1,1 @@
+This is the history of how I ported https://github.com/Oaxoa/fp-filters to various languages
