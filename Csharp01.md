@@ -1,18 +1,21 @@
-# Converting from https://github.com/Oaxoa/fp-filters 
+# Converting from https://github.com/Oaxoa/fp-filters - generate 
 
 Steps: 
 1. Clone the project - easy 
 
-2. Open in VSCode 0 easy 
+2. Open in VSCode - easy 
 
 3. Start discussing with GPT4.1 . Easy enough - see [Whole discussion](#discussion)
 
 4. Verifying the results. This was the difficult part. 
 
 
-So in the time span of 1 hour I have a fully testable C# solution.  As I said , the part 4 was the difficult part - verifying the tests.
+So in the time span of 1 hour I have a fully testable C# solution. Anyway, I have added to this commit https://github.com/ignatandrei/Filters/commit/d2b16ffdece873de3946acea1d3aef393cbe975a
 
-Anyway, I have added to this commit https://github.com/ignatandrei/Filters/commit/d2b16ffdece873de3946acea1d3aef393cbe975a
+
+As I said , the part 4 was the difficult part - verifying the tests.
+
+
 
 
 
