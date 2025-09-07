@@ -1,4 +1,4 @@
-# Converting from https://github.com/Oaxoa/fp-filters - cosmeting changes to global.cs
+# Converting from https://github.com/Oaxoa/fp-filters - cosmetic changes to global.cs
 
 I am fond of having all the usings declarations in a global.cs file by using global ( as opposed to have one by each file )
 So I want that AI to remove redundant using statements from test and filter files and introduced global using directives in new global.cs files for both FpFilters and FpFilters.Tests projects.
