@@ -154,10 +154,12 @@ SCENARIO: Should check if every element passes condition
 FEATURE FINISHED: ArrayFiltersFeature
 ```
 
+The result is a comprehensive, understandable test suite that makes it easy to spot issues and verify correctness.
 I can read the output and see if something is wrong.
 
 
 Commit : https://github.com/ignatandrei/Filters/commit/1d35d2eb2ee5a4e78346ba95f163e0d67e221fbe
+
 
 
 

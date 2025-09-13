@@ -5,6 +5,7 @@ So I want that AI to remove redundant using statements from test and filter file
 
 So I tried to make AI to move usings for me see [Whole discussion](#discussion)
 
+The end result is a streamlined project structure that compiles successfully and follows modern C# best practices.
 It had required several iterations and manual correction of a hallucination.
 
 Commit : https://github.com/ignatandrei/Filters/commit/6de16de37b9eb5ebd4da494f7e4bffa90371ee34

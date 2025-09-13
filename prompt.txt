@@ -1,0 +1,2 @@
+Please read   each markdown file in the current solution ( it is about improving a C# project for that translates a typescript one ). Write all the the summary for each file in an markdown file named summary.md . Keep a blogpost style for each summary
+

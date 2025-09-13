@@ -6,6 +6,9 @@ Being functional tests, I do aim to be 100 % code coverage. However, I should se
 
 2. Didn't make clear that for HTML report I need ReportGenerator . 
 
+
+The automation script ensures coverage is always visible and actionable, with clear setup instructions.
+
 Commit
 
 https://github.com/ignatandrei/Filters/commit/3d55115d1052708259d6c710efd5276c88fc9306

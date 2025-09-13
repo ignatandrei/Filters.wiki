@@ -41,6 +41,7 @@ internal class ConfiguredLightBddScopeAttribute : LightBddScopeAttribute
 
 ```
 
+The solution now generates detailed reports after each test run, making it easier to review and share results.
 And this is one of the cases in which I do prefer writing myself the code...
 
 Branch:
