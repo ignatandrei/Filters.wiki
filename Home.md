@@ -12,3 +12,4 @@
 - **Csharp10**: I describe namespace refactoring to avoid redundancy, troubleshooting compilation issues, and resolving missing method errors.
 - **Csharp11**: I outline the steps I took to deploy the project to NuGet, including automation via GitHub Actions and requirements for secure publishing.
 - **Csharp11**: Outlines steps for deploying the project to NuGet, including automation via GitHub Actions and requirements for secure publishing.
+- **Conclusions**: Final thoughts
